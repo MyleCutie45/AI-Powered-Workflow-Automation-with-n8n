@@ -1,13 +1,3 @@
-# AI Assistant via Telegram with n8n Automation
-
-
-[![n8n](https://img.shields.io/badge/built%20with-n8n-2087c3)](https://n8n.io/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-
-**AI Assistant** is an intelligent virtual assistant powered by **n8n** and integrated with **Telegram**. It automates tasks such as answering queries, handling emails, scheduling meetings, and analyzing images—all from your Telegram chat.
-
----
 
 ## Key Features
 
